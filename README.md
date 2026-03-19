@@ -1,4 +1,4 @@
-# 👻 Desau Kutukan - Whisper of the Curse
+# <img width="32" height="32" alt="image" src="https://github.com/user-attachments/assets/4c786946-a868-4914-8743-cf405231dc34" /> Desau Kutukan - Whisper of the Curse
 
 > **A Psychological Horror Visual Novel from Indonesia**
 > Created by Tegar Ibrahim - **XKYSoft Interactive**
