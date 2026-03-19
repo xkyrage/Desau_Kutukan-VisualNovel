@@ -2,7 +2,11 @@
 <html>
     <head>
         <title>Loading TyranoScript</title>
-
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+        <meta name="mobile-web-app-capable" content="yes">
+        <meta name="apple-mobile-web-app-capable" content="yes">
+        <meta name="theme-color" content="#000000">
+        
         <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
         <meta name="viewport" content="width=device-width,initial-scale=1,user-scalable=no" />
         <meta name="robots" content="noindex,nofollow" />
@@ -88,6 +92,27 @@
         <script src="./tyrano/libs/jsQR.js"></script>
         <script src="./tyrano/libs/anime.min.js"></script>
         <script src="./tyrano/libs/lz-string.min.js"></script>
+        <script>
+            window.addEventListener("load", function() {
+              setTimeout(function() {
+                window.scrollTo(0, 1);
+              }, 100);
+            });
+        </script>
+        <script>
+function enterFullscreen() {
+  const el = document.documentElement;
+
+  if (el.requestFullscreen) el.requestFullscreen();
+  else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
+  else if (el.msRequestFullscreen) el.msRequestFullscreen();
+}
+
+document.addEventListener('click', function once() {
+  enterFullscreen();
+  document.removeEventListener('click', once);
+});
+</script>
         
     </head>
 
