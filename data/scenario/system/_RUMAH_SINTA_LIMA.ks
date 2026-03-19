@@ -1,0 +1,6 @@
+[preload  storage="./data/bgimage/BLANK.png"  ]
+[preload  storage="./data/bgimage/BG_SINTA_HOME.png"  ]
+[preload  storage="./data/bgimage/BG_SINTA_KITCHEN.png"  ]
+[preload  storage="./data/bgimage/BG_SINTA_ROOM_UPDATE.png"  ]
+[preload  storage="./data/bgimage/BG_SINTA_SHOWER.png"  ]
+[return]

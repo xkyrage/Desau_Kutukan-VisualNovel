@@ -1,0 +1,7 @@
+[preload  storage="./data/bgimage/BG_RS_INAP.png"  ]
+[preload  storage="./data/bgimage/BG_KORIDOR_RAWAT_INAP.png"  ]
+[preload  storage="./data/bgimage/BLANK.png"  ]
+[preload  storage="./data/bgimage/BG_SUSTER_LOCKER_ROOM.png"  ]
+[preload  storage="./data/bgimage/BG_CORRIDOR_ONE.png"  ]
+[preload  storage="./data/bgimage/BG_RS_PARKIRLOT.png"  ]
+[return]
