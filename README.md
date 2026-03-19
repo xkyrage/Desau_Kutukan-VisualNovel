@@ -10,7 +10,7 @@
 
 ## 🎮 Play the Game
 
-[![Sponsor on GitHub](https://dabuttonfactory.com/button.png?t=Click+To+Play&f=Roboto-Bold&ts=28&tc=fff&hp=45&vp=20&w=1000&h=50&c=11&bgt=unicolored&bgc=f00)](https://desau-kutukan-visual-novel.vercel.app/)
+[![Sponsor on GitHub](https://dabuttonfactory.com/button.png?t=Click+To+Play&f=Roboto-Bold&ts=28&tc=fff&hp=45&vp=20&w=1000&h=50&c=11&bgt=unicolored&bgc=f00)](https://desau-kutukan-official-page.vercel.app/#play)
 
 > ⚠️ Recommended to play with headphones and in a dark room for the best experience.
 ---
